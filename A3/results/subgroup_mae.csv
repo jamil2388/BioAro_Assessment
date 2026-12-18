@@ -1,0 +1,37 @@
+measurement,grouping,group,n_captures,n_subjects,MAE
+HR,fitzpatrick,I-II,22,22,1.6045454545454554
+HR,fitzpatrick,III-IV,27,24,2.2074074074074073
+HR,fitzpatrick,V-VI,11,11,9.599999999999998
+HR,lighting,bright,19,16,5.368421052631581
+HR,lighting,indoor,27,20,2.47037037037037
+HR,lighting,low,14,12,2.27142857142857
+HR,motion,high,12,12,5.266666666666669
+HR,motion,low,29,18,2.6413793103448264
+HR,motion,still,19,14,3.1947368421052635
+SpO2,fitzpatrick,I-II,22,22,1.6454545454545462
+SpO2,fitzpatrick,III-IV,27,24,1.2296296296296292
+SpO2,fitzpatrick,V-VI,11,11,0.6727272727272745
+SpO2,lighting,bright,19,16,0.9210526315789481
+SpO2,lighting,indoor,27,20,1.3370370370370368
+SpO2,lighting,low,14,12,1.6571428571428584
+SpO2,motion,high,12,12,0.9166666666666655
+SpO2,motion,low,29,18,1.3000000000000012
+SpO2,motion,still,19,14,1.478947368421053
+Systolic BP,fitzpatrick,I-II,22,22,7.454545454545454
+Systolic BP,fitzpatrick,III-IV,27,24,7.0
+Systolic BP,fitzpatrick,V-VI,11,11,8.909090909090908
+Systolic BP,lighting,bright,19,16,9.631578947368421
+Systolic BP,lighting,indoor,27,20,6.0
+Systolic BP,lighting,low,14,12,7.571428571428571
+Systolic BP,motion,high,12,12,6.25
+Systolic BP,motion,low,29,18,6.068965517241379
+Systolic BP,motion,still,19,14,10.526315789473685
+Diastolic BP,fitzpatrick,I-II,22,22,7.636363636363637
+Diastolic BP,fitzpatrick,III-IV,27,24,5.777777777777778
+Diastolic BP,fitzpatrick,V-VI,11,11,3.8181818181818183
+Diastolic BP,lighting,bright,19,16,7.421052631578948
+Diastolic BP,lighting,indoor,27,20,5.444444444444445
+Diastolic BP,lighting,low,14,12,5.571428571428571
+Diastolic BP,motion,high,12,12,4.833333333333333
+Diastolic BP,motion,low,29,18,6.0
+Diastolic BP,motion,still,19,14,7.052631578947368
