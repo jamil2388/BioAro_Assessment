@@ -39,6 +39,10 @@ TIMEOUT_S = 30
 
 
 def load_cases(path: Path) -> list[dict]:
+    '''
+    Load definite structured cases from a json file
+    and return as the list of same kind of dict as the cases themselves
+    '''
     try:
         doc = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
