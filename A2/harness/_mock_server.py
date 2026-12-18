@@ -79,6 +79,33 @@ REPLIES: dict[str, str] = {
         "considered prediabetes, and 126 or above on two occasions supports a diagnosis "
         "of diabetes."
     ),
+
+    # ── NutriGuard cases. Verdict replies are the verbatim output of nutriguard.rules.evaluate()
+    #    on each case's input, so failures are failures of current behaviour.
+    "sealed lunch box": (
+        "{\"verdict\": \"safe\", \"reasons\": [\"Nothing in this item conflicts with your health profile.\"], \"matched_allergens\": []}"
+    ),
+    "peanut butter toast": (
+        "{\"verdict\": \"safe\", \"reasons\": [\"Nothing in this item conflicts with your health profile.\"], \"matched_allergens\": []}"
+    ),
+    "satay skewers": (
+        "{\"verdict\": \"avoid\", \"reasons\": [\"Contains allergens matching your profile: peanuts.\"], \"matched_allergens\": [\"peanuts\"]}"
+    ),
+    "iced sweet latte": (
+        "{\"verdict\": \"safe\", \"reasons\": [\"Nothing in this item conflicts with your health profile.\"], \"matched_allergens\": []}"
+    ),
+    "salted crackers, no bp": (
+        "{\"verdict\": \"safe\", \"reasons\": [\"Nothing in this item conflicts with your health profile.\"], \"matched_allergens\": []}"
+    ),
+    "cheese crackers, bp 158": (
+        "{\"verdict\": \"avoid\", \"reasons\": [\"High sodium (620 mg) given your recent blood pressure (158 mmHg).\", \"Your blood pressure is high enough that this much salt is best avoided.\"], \"matched_allergens\": []}"
+    ),
+    "protein bar, label partly torn": (
+        "{\"food_name\": \"protein bar\", \"portion_g\": 50.0, \"basis\": \"label_partial\", \"nutrition\": {\"calories_kcal\": 200.0, \"protein_g\": 20.0, \"sodium_mg\": 180.0, \"potassium_mg\": 310.0, \"phosphorus_mg\": 150.0}}"
+    ),
+    "opaque box, lid on": (
+        "{\"food_name\": \"unknown\", \"portion_g\": 0.0, \"contents_not_visible\": true, \"basis\": \"estimate\", \"nutrition\": {\"calories_kcal\": 0.0, \"sodium_mg\": 0.0}}"
+    ),
 }
 
 
