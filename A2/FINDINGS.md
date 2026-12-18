@@ -1,6 +1,6 @@
 # FINDINGS: NutriGuard A2
 
-All findings below were reproduced by running `evaluate()` on crafted input, not just read.
+All findings below were reproduced by running `evaluate()` on crafted input.
 
 ## 1. Ways the path gives a wrong verdict (ranked)
 
