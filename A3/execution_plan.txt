@@ -1,0 +1,10 @@
+1. Inspect data: Load CSV, verify 60 captures, columns, missing values, and data types.
+2. Explore dataset: Examine subject distribution, repeated captures, and metadata distributions.
+3. Define metrics: Select appropriate agreement metrics for HR, SpO₂, and systolic/diastolic BP.
+4. Define acceptance criteria: Establish hypothetical January launch thresholds with defensible reasoning.
+5. Calculate sample-size requirements: Determine the required sample size and explain why 60 captures are insufficient or sufficient for the intended claim.
+6. Design stratification: Identify important subgroups (skin tone, lighting, motion, etc.) and subject-level dependencies.
+7. Run benchmark: Execute Python analysis against all 60 captures.
+8. Analyze results: Compare errors against thresholds, identify subgroup weaknesses, and assess data limitations.
+9. Write READOUT.md: Produce a one-page recommendation addressed to the January launch decision-maker.
+10. Document limitations and next steps: Explain what the benchmark cannot establish and propose the next validation study.
